@@ -1,3 +1,4 @@
 Welcome to the metasfresh wiki!
 
-How to clone a wiki: https://help.github.com/articles/adding-and-editing-wiki-pages-locally/
+For now, this is just a kind of notepad, where we can all issue-related notes.
+Feel free to make further use of it.
