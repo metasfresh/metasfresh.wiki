@@ -10,7 +10,7 @@ Please keep in mind the resulting code shall have that quality.
 
 Consider applying The Boy Scout Rule as much as possible. So basically consider refactoring the code around.
 
-This refactoring step shall be estimated explicitly in concept.
+This refactoring step shall be estimated explicitly in the concept.
 This will help the product owner to decide if we want to invest in that refactoring or not.
 
 Consider & estimate automatic testing.
