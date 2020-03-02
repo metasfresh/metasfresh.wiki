@@ -1,3 +1,7 @@
+https://github.com/ryanmcdermott/clean-code-javascript as our coding guideline.
+
+# More precisely, what does that mean?
+
 ## For Reviewer
 It means that when the reviewer is reviewing the code he/she will make sure the code quality is accordingly to those rules. If the code is not up to those standards it is higly advisable to refuse the integration and ask the initial developer to do the required changes.
 
