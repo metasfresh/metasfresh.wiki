@@ -1,10 +1,10 @@
-For Reviewer
+## For Reviewer
 It means that when the reviewer is reviewing the code he/she will make sure the code quality is accordingly to those rules. If the code is not up to those standards it is higly advisable to refuse the integration and ask the initial developer to do the required changes.
 
-For Developer:
+## For Developer:
 It means that those coding standards are respected as much as possible while developing. Exceptions from coding guidelines shall be documented (on issue page or directy in the code... depends on the situation).
 
-While doing concepting & estimation:
+### While doing concepting & estimation:
 
 Please keep in mind the resulting code shall have that quality.
 
